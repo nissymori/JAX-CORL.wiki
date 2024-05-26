@@ -38,20 +38,21 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 - Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [3]
 - Results: From Table 2 (Only mean)
 
-|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
-|---|---|---|---|---|---|---|
-|Reference|47.4|89.6|63.9|64.2|84.2|108.9|
-|Ours|43.9|89.1|46.5|52.7|77.9|109.1|
+|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|Note|
+|---|---|---|---|---|---|---|---|
+|Reference|47.4|89.6|63.9|64.2|84.2|108.9|1M steps, average over 10 episodes|
+|Ours|43.9|89.1|46.5|52.7|77.9|109.1|1M steps, average over 5 episodes|
+
 
 ### TD3+BC
 - Codebase: [Original](https://github.com/sfujim/TD3_BC)
 - Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [3]
 - Results: From Table 2 (Only mean)
 
-|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
-|---|---|---|---|---|---|---|
-|Reference|48.1|93.7|59.1|98.1|84.3|110.5|
-|Ours|48.1|93.0|46.5|105.5|72.7|109.2|
+|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|Note|
+|---|---|---|---|---|---|---|---|
+|Reference|48.1|93.7|59.1|98.1|84.3|110.5|1M steps, average over 10 episodes|
+|Ours|48.1|93.0|46.5|105.5|72.7|109.2|1M steps, average over 5 episodes|
 
 ### DT
 - Codebase: [min-decision-trainsformer](https://github.com/nikhilbarhate99/min-decision-transformer/blob/master/scripts/test.py)
