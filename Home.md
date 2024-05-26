@@ -26,6 +26,7 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 - Codebase: [JaxCQL](https://github.com/young-geng/JaxCQL)
 - Paper using the codebase: [Cal-QL](https://arxiv.org/abs/2303.05479) [2]
 - Results: From Table 5 (Only mean)
+
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
 |---|---|---|---|---|---|---|
 |Reference|53|59|78|86|80|100|
