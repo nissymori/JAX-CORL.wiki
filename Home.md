@@ -23,6 +23,12 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 - Paper using the codebase: [Cal-QL](https://arxiv.org/abs/2303.05479) [2]
 - Results
 
+|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
+|---|---|---|---|---|---|---|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+
+
 ### IQL
 - Codebase: [Original](https://github.com/ikostrikov/implicit_q_learning)
 - Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [3]
