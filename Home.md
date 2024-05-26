@@ -7,17 +7,33 @@ Considering this situation, **we did our best to choose single reliable existing
 
 Here for each algorithm, we report
 - **The codebase we referred to (Also in README)**
-- **Published paper using the codebase (If exists)**
+- **Published paper using the codebase for baseline experiment (If exists)**
 - **The performance report by the paper**, (If there is not, accepted report with different codebase.)
 
-In near future, we may would run the codebase we refer by ourselves, but it takes time. Furthermore, for those who would like to use jax-corl as baselines in your own research, results from published papers would be more reliable certification to use.
+We can run the codebase we refer by ourselves, but it takes time. Furthermore, for those who would like to use jax-corl as baselines in your own research, results from published papers would be more reliable certification to use.
 
 ### AWAC
+- Codebase: [jaxrl](https://github.com/ikostrikov/jaxrl)
+- Paper using the codebase: [Cal-QL](https://arxiv.org/abs/2303.05479)
+- Results
+
 
 ### CQL
+- Codebase: [JaxCQL](https://github.com/young-geng/JaxCQL)
+- Paper using the codebase: [Cal-QL](https://arxiv.org/abs/2303.05479) [3]
+- Results
 
 ### IQL
+- Codebase: [Original](https://github.com/ikostrikov/implicit_q_learning)
+- Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [4]
+- Results
 
 ### TD3+BC
+- Codebase: [Original](https://github.com/sfujim/TD3_BC)
+- Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [4]
+- Results
 
 ### DT
+- Codebase: [min-decision-trainsformer](https://github.com/nikhilbarhate99/min-decision-transformer/blob/master/scripts/test.py)
+- Paper using the codebase: None
+- Results
