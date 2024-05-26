@@ -16,7 +16,10 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 - Codebase: [jaxrl](https://github.com/ikostrikov/jaxrl)
 - Paper using the codebase: [Cal-QL](https://arxiv.org/abs/2303.05479) [2]
 - Results
-
+|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
+|---|---|---|---|---|---|---|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
 
 ### CQL
 - Codebase: [JaxCQL](https://github.com/young-geng/JaxCQL)
@@ -33,12 +36,18 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 - Codebase: [Original](https://github.com/ikostrikov/implicit_q_learning)
 - Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [3]
 - Results
-
+|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
+|---|---|---|---|---|---|---|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
 ### TD3+BC
 - Codebase: [Original](https://github.com/sfujim/TD3_BC)
 - Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [3]
 - Results
-
+|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
+|---|---|---|---|---|---|---|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
 ### DT
 - Codebase: [min-decision-trainsformer](https://github.com/nikhilbarhate99/min-decision-transformer/blob/master/scripts/test.py)
 - Paper using the codebase: None
