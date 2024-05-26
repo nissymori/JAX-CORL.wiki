@@ -15,43 +15,42 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 ### AWAC
 - Codebase: [jaxrl](https://github.com/ikostrikov/jaxrl)
 - Paper using the codebase: [Cal-QL](https://arxiv.org/abs/2303.05479) [2]
-- Results
+- Results: From Table 5 (Only mean)
 
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
 |---|---|---|---|---|---|---|
-|-|-|-|-|-|-|-|
-|-|-|-|-|-|-|-|
+|Reference|49|72|58|30|75|86|
+|Ours|-|-|-|-|-|-|
 
 ### CQL
 - Codebase: [JaxCQL](https://github.com/young-geng/JaxCQL)
 - Paper using the codebase: [Cal-QL](https://arxiv.org/abs/2303.05479) [2]
-- Results
-
+- Results: From Table 5 (Only mean)
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
 |---|---|---|---|---|---|---|
-|-|-|-|-|-|-|-|
-|-|-|-|-|-|-|-|
+|Reference|53|59|78|86|80|100|
+|Ours|-|-|-|-|-|-|
 
 
 ### IQL
 - Codebase: [Original](https://github.com/ikostrikov/implicit_q_learning)
 - Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [3]
-- Results
+- Results: From Table 2 (Only mean)
 
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
 |---|---|---|---|---|---|---|
-|-|-|-|-|-|-|-|
-|-|-|-|-|-|-|-|
+|Reference|47.4|89.6|63.9|64.2|84.2|108.9|
+|Ours|43.9|89.1|46.5|52.7|77.9|109.1|
 
 ### TD3+BC
 - Codebase: [Original](https://github.com/sfujim/TD3_BC)
 - Paper using the codebase: [TD7](https://arxiv.org/abs/2306.02451) [3]
-- Results
+- Results: From Table 2 (Only mean)
 
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-med.|walker2d-me|
 |---|---|---|---|---|---|---|
-|-|-|-|-|-|-|-|
-|-|-|-|-|-|-|-|
+|Reference|48.1|93.7|59.1|98.1|84.3|110.5|
+|Ours|48.1|93.0|46.5|105.5|72.7|109.2|
 
 ### DT
 - Codebase: [min-decision-trainsformer](https://github.com/nikhilbarhate99/min-decision-transformer/blob/master/scripts/test.py)
