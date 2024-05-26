@@ -7,7 +7,8 @@ Considering this situation, **we did our best to choose single reliable existing
 
 Here for each algorithm, we report
 - **The codebase we referred to (Also in README)**
-- **The performance report by the paper which used the same codebase we referred**, If there is not, accepted report with different codebase.
+- **Published paper using the codebase (If exists)**
+- **The performance report by the paper**, (If there is not, accepted report with different codebase.)
 
 In near future, we may would run the codebase we refer by ourselves, but it takes time. Furthermore, for those who would like to use jax-corl as baselines in your own research, results from published papers would be more reliable certification to use.
 
