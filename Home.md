@@ -10,7 +10,7 @@ Here for each algorithm, we report
 - **Published paper using the codebase for baseline experiment (If exists)**
 - **The performance report by the paper**, (If there is not, accepted report with different codebase.)
 
-We can run the codebase we refer by ourselves, but it takes time. Furthermore, for those who would like to use jax-corl as baselines in your own research, results from published papers would be more reliable certification to use.
+We can run the codebase we refer by ourselves, but it takes time. Furthermore, for those who would like to use jax-corl as baselines in your own research, results from published papers would be more reliable certification to use. For details of the performance of ours, please refer to README.
 
 ### AWAC
 - Codebase: [jaxrl](https://github.com/ikostrikov/jaxrl)
