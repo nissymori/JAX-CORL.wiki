@@ -1,4 +1,4 @@
-#Validity of Reported Results and Hyperparameter Details
+# Validity of Reported Results and Hyperparameter Details
 
 Deep offline reinforcement learning (RL) algorithms are known to be highly sensitive to hyperparameters and small implementation details. This can be observed by skimming through various papers and comparing results. Surprisingly, even different deep neural network (DNN) libraries can produce different results despite identical code logic .
 
