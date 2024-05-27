@@ -5,7 +5,7 @@ As well known, deep offline RL algorithms are highly sensitive to hyperparameter
 In such situation, it is difficult to ensure the same performance between different codebases. In other words, there is no such thing as the performance of CQL as a unified value. What exists is, or rather, the performance of CQL with xxx hyperparameters written in xxx. 
 
 Considering this situation, 
-- chose **single reliable existing codebase **for each algorithm.
+- Chose **single reliable existing codebase** for each algorithm.
 - Tried to transfer that codebase into single-file jax code with **the same hyperparameters**.
 
 Here for each algorithm, we report
