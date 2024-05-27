@@ -1,19 +1,21 @@
-# Validity of the reported results and the details on hyperparameters.
+#Validity of Reported Results and Hyperparameter Details
 
-As well known, deep offline RL algorithms are highly sensitive to hyperparameters and small details of implementations. You feel that by skimming through some papers and comparing results. Surprisingly it is known that even different DNN libraries produce different results with the code logics identical [1].
+Deep offline reinforcement learning (RL) algorithms are known to be highly sensitive to hyperparameters and small implementation details. This can be observed by skimming through various papers and comparing results. Surprisingly, even different deep neural network (DNN) libraries can produce different results despite identical code logic .
 
-In such situation, it is difficult to ensure the same performance between different codebases. In other words, there is no such thing as the performance of CQL as a unified value. What exists is, or rather, the performance of CQL with xxx hyperparameters written in xxx. 
+In such a context, ensuring consistent performance across different codebases is challenging. Essentially, there is no single, unified performance value for an algorithm like Conservative Q-Learning (CQL). Instead, what exists is the performance of CQL with specific hyperparameters implemented in a particular codebase.
 
-Considering this situation, 
-- Chose **single reliable existing codebase** for each algorithm.
-- Tried to transfer that codebase into single-file jax code with **the same hyperparameters**.
+Given this situation, our approach was as follows:
 
-Here for each algorithm, we report
-- **The codebase we referred to (Also in README)**
-- **Published paper using the codebase for baseline experiment (If exists)**
-- **The performance report by the paper**, (If there is not, accepted report with different codebase.)
+- We chose a single reliable existing codebase for each algorithm.
+- We transferred that codebase into a single-file JAX code with the same hyperparameters.
 
-We can run the codebase we refer by ourselves, but it takes time. Furthermore, for those who would like to use jax-corl as baselines in your own research, results from published papers would be more reliable certification to use. For details of the performance of ours, please refer to [README](https://github.com/nissymori/JAX-CORL?tab=readme-ov-file#reports-for-d4rl-mujoco).
+For each algorithm, we report:
+
+- The codebase we referred to (also detailed in the README)
+- Published papers using the codebase for baseline experiments (if available)
+- The performance reported by the paper.
+
+Although we can run the referred codebase ourselves, for those who wish to use JAX-CoRL as a baseline in their own research, results from published papers provide a more reliable certification. For detailed performance reports of our implementations, please refer to the [README](https://github.com/nissymori/JAX-CORL?tab=readme-ov-file#reports-for-d4rl-mujoco).
 
 ### AWAC
 - Codebase: [jaxrl](https://github.com/ikostrikov/jaxrl)
