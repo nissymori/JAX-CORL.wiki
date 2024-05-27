@@ -6,14 +6,14 @@ In such a context, ensuring consistent performance across different codebases is
 
 Given this situation, our approach was as follows:
 
-- We chose a single reliable existing codebase for each algorithm.
-- We transferred that codebase into a single-file JAX code with the same hyperparameters.
+- We chose a **single reliable existing codebase** for each algorithm.
+- We transferred that codebase into a single-file JAX code with the **same hyperparameters.**
 
 For each algorithm, we report:
 
-- The codebase we referred to (also detailed in the README)
-- Published papers using the codebase for baseline experiments (if available)
-- The performance reported by the paper.
+- **The codebase we referred to** (also detailed in the README)
+- **Published papers using the codebase for baseline experiments** (if available)
+- **The performance reported by the paper.**
 
 Although we can run the referred codebase ourselves, for those who wish to use JAX-CoRL as a baseline in their own research, results from published papers provide a more reliable certification. For detailed performance reports of our implementations, please refer to the [README](https://github.com/nissymori/JAX-CORL?tab=readme-ov-file#reports-for-d4rl-mujoco).
 
