@@ -11,7 +11,7 @@ Given this situation, our approach was as follows:
 
 For each algorithm, we report:
 
-- **The codebase we referred to** (also detailed in the README)
+- **The codebase we referred to** (also listed in the [README](https://github.com/nissymori/JAX-CORL?tab=readme-ov-file#credits))
 - **Published papers using the codebase for baseline experiments** (if available)
 - **The performance reported by the paper.**
 
