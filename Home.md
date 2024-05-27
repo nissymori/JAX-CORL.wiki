@@ -20,7 +20,7 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-m|walker2d-me|
 |---|---|---|---|---|---|---|
 |Reference|49|72|58|30|75|86|
-|Ours|-|-|-|-|-|-|
+|Ours|42|77|51|52|68|91|
 
 ### CQL
 - Codebase: [JaxCQL](https://github.com/young-geng/JaxCQL)
@@ -30,7 +30,7 @@ We can run the codebase we refer by ourselves, but it takes time. Furthermore, f
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-m|walker2d-me|
 |---|---|---|---|---|---|---|
 |Reference|53|59|78|86|80|100|
-|Ours|-|-|-|-|-|-|
+|Ours|49|54|78|90|80|110|
 
 
 ### IQL
