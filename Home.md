@@ -46,7 +46,7 @@ Although we can run the referred codebase ourselves, for those who wish to use J
 |ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-m|walker2d-me|Note|
 |---|---|---|---|---|---|---|---|
 |Reference|47.4|89.6|63.9|64.2|84.2|108.9|1M steps, average over 10 episodes|
-|Ours|43.9|89.1|46.5|52.7|77.9|109.1|1M steps, average over 5 episodes|
+|Ours|43.3|92.9|52.2|53.4|75.3|109.2|1M steps, average over 5 episodes|
 
 
 ### TD3+BC
