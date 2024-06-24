@@ -69,6 +69,17 @@ Although we can run the referred codebase ourselves, for those who wish to use J
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
 
+### TD7
+- Codebase: [TD7(original)](https://github.com/sfujim/TD7)
+- Paper using the codebase: None
+- Results
+
+|ver|halfcheetah-m|halfcheetah-me|hopper-m|hopper-me|walker2d-m|walker2d-me|
+|---|---|---|---|---|---|---|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+
+
 ## Reference
 - [1] Tarasov, Denis, et al. "CORL: Research-oriented deep offline reinforcement learning library." Advances in Neural Information Processing Systems 36 (2024).
 - [2] Nakamoto, Mitsuhiko, et al. "Cal-ql: Calibrated offline rl pre-training for efficient online fine-tuning." Advances in Neural Information Processing Systems 36 (2024).
